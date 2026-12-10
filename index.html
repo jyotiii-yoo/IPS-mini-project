@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Library Seat — Jain University Campus Library</title>
+    <meta
+      name="description"
+      content="Discover library seat availability in the Main Reading Area at JAIN (Deemed-to-be University) with a simple and smarter digital experience."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..600;1,9..40,400..600&family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,400,0,1;1,9..144,400,0,1&family=Space+Grotesk:wght@700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-page="home">
+    <header class="site-nav">
+      <div class="container">
+        <input type="checkbox" id="mobile-nav-toggle" class="mobile-nav-checkbox" aria-hidden="true" />
+        <div class="header-row">
+          <a class="brand-link" href="index.html" aria-label="Library Seat Home">
+            <span class="brand-mark">
+              <img src="assets/book%20icon.png" alt="" width="21" height="21" />
+            </span>
+            <span class="brand-title">LIBRARY SEAT</span>
+          </a>
+
+          <nav class="page-links" aria-label="Primary navigation">
+            <a class="nav-link is-active" href="index.html" aria-current="page">Home</a>
+            <a class="nav-link" href="dashboard.html">Dashboard</a>
+            <a class="nav-link" href="how-it-works.html">How It Works</a>
+            <a class="nav-link" href="about.html">About</a>
+          </nav>
+
+          <a class="btn nav-cta" href="dashboard.html">
+            <span class="nav-cta-text">Check Availability</span>
+            <img class="arrow-icon" src="assets/arrow%20icon.png" alt="" width="18" height="18" />
+          </a>
+
+          <label
+            class="mobile-menu-btn"
+            for="mobile-nav-toggle"
+            aria-label="Toggle navigation menu"
+            role="button"
+            tabindex="0"
+          >
+            <span class="mobile-menu-bar"></span>
+            <span class="mobile-menu-bar"></span>
+            <span class="mobile-menu-bar"></span>
+          </label>
+        </div>
+
+        <nav class="mobile-drawer" id="mobile-nav-drawer" aria-label="Mobile navigation">
+          <a class="nav-link is-active" href="index.html" aria-current="page">Home</a>
+          <a class="nav-link" href="dashboard.html">Dashboard</a>
+          <a class="nav-link" href="how-it-works.html">How It Works</a>
+          <a class="nav-link" href="about.html">About</a>
+          <a class="btn nav-cta" href="dashboard.html">
+            <span class="nav-cta-text">Check Availability</span>
+            <img class="arrow-icon" src="assets/arrow%20icon.png" alt="" width="18" height="18" />
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero-section">
+        <div class="container">
+          <div class="hero-split">
+            <div class="hero-copy">
+              <div class="status-label">
+                <img
+                  class="status-dot icon-lime"
+                  src="assets/Status%20dot.png"
+                  alt=""
+                  width="7"
+                  height="7"
+                />
+                <p class="status-label-text">JAIN UNIVERSITY  /  CAMPUS LIBRARY</p>
+              </div>
+
+              <h1 class="hero-heading">
+                <span>Find Your Seat.</span>
+                <span class="hero-heading-italic">Focus on</span>
+                <span class="hero-heading-italic">Your Goals.</span>
+              </h1>
+
+              <p class="hero-subtitle">
+                Discover library seat availability with a simple and smarter digital experience.
+              </p>
+
+              <div class="hero-actions">
+                <a class="btn btn-hero-primary" href="dashboard.html">
+                  <span>Check Availability</span>
+                  <img
+                    class="arrow-icon"
+                    src="assets/arrow%20icon.png"
+                    alt=""
+                    width="18"
+                    height="18"
+                  />
+                </a>
+                <a class="btn btn-hero-secondary" href="how-it-works.html">
+                  <span>Explore How It Works</span>
+                </a>
+              </div>
+
+              <div class="library-location">
+                <img
+                  class="pin-icon-sm"
+                  src="assets/pin%20icon.png"
+                  alt=""
+                  width="15"
+                  height="15"
+                />
+                <p class="library-location-text">College Library · Main Reading Area</p>
+              </div>
+            </div>
+
+            <div class="library-photo-card">
+              <img
+                class="library-photo-img"
+                src="assets/Library%20photo.png"
+                alt="Student reading a book at a table in the College Library main reading area"
+                width="624"
+                height="545"
+              />
+              <div class="photo-caption">
+                <img
+                  class="photo-caption-icon icon-white"
+                  src="assets/book%20icon.png"
+                  alt=""
+                  width="16"
+                  height="16"
+                />
+                <p class="photo-caption-text">A space to focus</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="preview-section" aria-label="Example availability snapshot">
+        <div class="container">
+          <div class="snapshot-panel">
+            <div class="reading-area-snapshot">
+              <div class="snapshot-label">
+                <img
+                  class="status-dot"
+                  src="assets/Status%20dot.png"
+                  alt=""
+                  width="7"
+                  height="7"
+                />
+                <p class="snapshot-label-text">EXAMPLE AVAILABILITY</p>
+              </div>
+              <p class="snapshot-area-title">Main Reading Area</p>
+              <p class="snapshot-subtext">Example count · Not live</p>
+            </div>
+
+            <div class="snapshot-metrics">
+              <div class="snapshot-stat">
+                <p class="snapshot-stat-value" data-seat-total>40</p>
+                <p class="snapshot-stat-label">Total seats</p>
+              </div>
+
+              <div class="snapshot-stat">
+                <p class="snapshot-stat-value" data-seat-occupied>34</p>
+                <p class="snapshot-stat-label">Occupied</p>
+              </div>
+
+              <div class="snapshot-stat snapshot-stat-available">
+                <p class="snapshot-stat-value" data-seat-available>6</p>
+                <p class="snapshot-stat-label">Available</p>
+              </div>
+            </div>
+
+            <a class="btn btn-dark-pill" href="dashboard.html">
+              <span>View Dashboard</span>
+              <img
+                class="arrow-icon icon-white"
+                src="assets/arrow%20icon.png"
+                alt=""
+                width="18"
+                height="18"
+              />
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="benefits-section">
+        <div class="container">
+          <div class="benefits-inner">
+            <div class="benefits-intro">
+              <p class="section-kicker">BUILT FOR STUDENTS</p>
+              <h2 class="benefits-title">Less searching. More studying.</h2>
+              <p class="benefits-subtitle">
+                Know what to expect before you head to the reading area.
+              </p>
+            </div>
+
+            <div class="benefit-cards">
+              <article class="benefit-card benefit-card--lilac">
+                <div class="benefit-card-top">
+                  <div class="feature-icon-box">
+                    <img src="assets/chair%20icon.png" alt="" width="20" height="20" />
+                  </div>
+                  <p class="benefit-index-num">01 / 03</p>
+                </div>
+                <h3 class="benefit-card-title">See open seats</h3>
+                <p class="benefit-card-desc">
+                  Check how many seats are available in the main reading area.
+                </p>
+              </article>
+
+              <article class="benefit-card benefit-card--peach">
+                <div class="benefit-card-top">
+                  <div class="feature-icon-box">
+                    <img src="assets/clock%20icon.png" alt="" width="20" height="20" />
+                  </div>
+                  <p class="benefit-index-num">02 / 03</p>
+                </div>
+                <h3 class="benefit-card-title">Plan your visit</h3>
+                <p class="benefit-card-desc">
+                  Use a timestamped count to decide whether to head over or check again later.
+                </p>
+              </article>
+
+              <article class="benefit-card benefit-card--lime">
+                <div class="benefit-card-top">
+                  <div class="feature-icon-box">
+                    <img src="assets/chart%20icon.png" alt="" width="20" height="20" />
+                  </div>
+                  <p class="benefit-index-num">03 / 03</p>
+                </div>
+                <h3 class="benefit-card-title">Understand the count</h3>
+                <p class="benefit-card-desc">
+                  See total, occupied, and available seats side by side.
+                </p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="closing-section">
+        <div class="container">
+          <div class="dashboard-invitation">
+            <div class="invitation-copy">
+              <h2 class="invitation-title">Know before you go.</h2>
+              <p class="invitation-subtitle">Start with a quick look at the reading area.</p>
+            </div>
+
+            <a class="btn btn-lime-pill" href="dashboard.html">
+              <span>Check Availability</span>
+              <img class="arrow-icon" src="assets/arrow%20icon.png" alt="" width="18" height="18" />
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-row">
+          <div class="project-identity">
+            <a class="brand-link" href="index.html" aria-label="Library Seat Home">
+              <span class="brand-mark">
+                <img src="assets/book%20icon.png" alt="" width="21" height="21" />
+              </span>
+              <span class="brand-title">LIBRARY SEAT</span>
+            </a>
+            <p class="footer-sub">An IPS project at JAIN (Deemed-to-be University)</p>
+          </div>
+
+          <nav class="footer-links" aria-label="Footer navigation">
+            <a class="footer-link" href="index.html">Home</a>
+            <a class="footer-link" href="dashboard.html">Dashboard</a>
+            <a class="footer-link" href="how-it-works.html">How It Works</a>
+            <a class="footer-link" href="about.html">About</a>
+          </nav>
+        </div>
+      </div>
+    </footer>
+
+  </body>
+</html>
