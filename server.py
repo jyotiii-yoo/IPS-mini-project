@@ -113,8 +113,15 @@ def render_html_with_seats(filename: str, seats: list[bool]) -> bytes:
         rf'\g<1>{m["percent"]}% OCCUPIED\g<3>',
         html,
     )
-    if "<!--SSR_SEAT_GRID-->" in html:
-        html = html.replace("<!--SSR_SEAT_GRID-->", render_seat_grid_html(seats))
+    grid_html = render_seat_grid_html(seats)
+    if "<!--SSR_SEAT_GRID_START-->" in html and "<!--SSR_SEAT_GRID_END-->" in html:
+        html = re.sub(
+            r"<!--SSR_SEAT_GRID_START-->[\s\S]*?<!--SSR_SEAT_GRID_END-->",
+            f"<!--SSR_SEAT_GRID_START-->\n                {grid_html}\n                <!--SSR_SEAT_GRID_END-->",
+            html,
+        )
+    elif "<!--SSR_SEAT_GRID-->" in html:
+        html = html.replace("<!--SSR_SEAT_GRID-->", grid_html)
 
     return html.encode("utf-8")
 
